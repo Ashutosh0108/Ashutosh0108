@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ashutosh Kumar Singh 👋</h1>
 
 <p align="center">
-  <b>Data Engineer · MLOps · Agentic AI</b><br/>
+  <b>Data Engineer @ DataGrokr · ML Pipelines · LLM & Agentic AI · DevSecOps</b><br/>
   Building end-to-end ML pipelines and intelligent data systems · Bangalore, India
 </p>
 
@@ -16,10 +16,10 @@
 
 ### 🧠 What I Do
 
-- Build **ML training & validation pipelines** on Azure
-- Deploy **production APIs** backed by ML model endpoints
-- Work with **Synapse, Azure ML, and cloud-native data stacks**
-- Currently exploring **Agentic AI** — building agents that reason over real data
+- Build **end-to-end ML data pipelines** — raw data preprocessing, model training, validation and comparison on Azure
+- Deploy **production-grade APIs** integrated with ML model endpoints and Synapse lookup tables
+- Build **LLM-powered agents** that reason over real data using tool calling and multi-step pipelines
+- Co-created **Cloud Security Mastery & DevSecOps Mastery** upskilling programs at DataGrokr
 
 ---
 
@@ -31,17 +31,24 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 
-**Cloud & MLOps**
+**Cloud & Infrastructure**
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
-![Azure ML](https://img.shields.io/badge/Azure_ML-0078D4?logo=microsoftazure&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-**AI & Agents**
+**MLOps & DevOps**
+
+![Azure ML](https://img.shields.io/badge/Azure_ML-0078D4?logo=microsoftazure&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![DevSecOps](https://img.shields.io/badge/DevSecOps-Security-red)
+
+**AI & LLM**
 
 ![LLM](https://img.shields.io/badge/LLM-Groq_Llama3-orange)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-Tool_Calling-purple)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
 ---
 
@@ -49,7 +56,7 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [🏏 IPL SQL Agent](https://github.com/Ashutosh0108/ipl-sql-agent) | Ask IPL stats in plain English or Hindi — agent generates SQL, runs it, explains the result | Python, Groq, Streamlit, SQLite |
+| [🏏 IPL SQL Agent](https://github.com/Ashutosh0108/ipl-sql-agent) | Conversational AI agent — ask IPL stats in plain English or Hindi, agent understands intent, generates SQL, and explains results naturally | Python · Groq LLaMA3 · Streamlit · SQLite |
 
 ---
 
@@ -64,12 +71,13 @@
 
 ### 📈 Current Focus
 
-- 🔭 Building **agentic AI systems** that work on real enterprise data
-- 🌱 Learning **LLMOps** — deploying, monitoring, and maintaining LLMs in production
-- 💬 Ask me about **Azure ML pipelines, API deployment, or SQL agents**
+- 🤖 Building **production-grade agentic AI systems** on real enterprise data
+- ☁️ Deepening expertise in **MLOps** — model monitoring, drift detection, CI/CD for ML
+- 🔐 **DevSecOps** — secure pipeline design and cloud security architecture
+- 💬 Ask me about **ML pipelines · LLM agents · Azure · API deployment**
 
 ---
 
 <p align="center">
-  <i>Open to collaborations on data engineering and AI agent projects</i>
+  <i>Open to collaborations on data engineering, LLM applications, and AI agent projects</i>
 </p>
